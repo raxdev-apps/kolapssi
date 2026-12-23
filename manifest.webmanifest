@@ -1,0 +1,105 @@
+{
+ "id": "/kolapssi/",
+ "name": "Kolaps SI",
+ "short_name": "Kolaps SI",
+ "description": "Kdo bo rešil slovenski promet? Vodi nadzorni center avtocest: 30 izmen z zgodbo, plugi, ki pridejo čez 6 ur, in krivec, ki trosi vzmetnice.",
+ "lang": "sl",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0b2b22",
+ "theme_color": "#0b2b22",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Dnevni izziv",
+   "url": "./#dnevni",
+   "icons": [
+    {
+     "src": "icons/pot-dnevni.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Nadaljuj kariero",
+   "url": "./#kariera",
+   "icons": [
+    {
+     "src": "icons/pot-kariera.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "AC Boss",
+   "url": "./#boss",
+   "icons": [
+    {
+     "src": "icons/pot-boss.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "icons/zaslon-1.webp",
+   "sizes": "540x1198",
+   "type": "image/webp",
+   "form_factor": "narrow",
+   "label": "Začetni zaslon"
+  },
+  {
+   "src": "icons/zaslon-2.webp",
+   "sizes": "540x1198",
+   "type": "image/webp",
+   "form_factor": "narrow",
+   "label": "Izmena na primorki"
+  },
+  {
+   "src": "icons/zaslon-3.webp",
+   "sizes": "540x1198",
+   "type": "image/webp",
+   "form_factor": "narrow",
+   "label": "Moj center"
+  },
+  {
+   "src": "icons/zaslon-siroko.webp",
+   "sizes": "1280x720",
+   "type": "image/webp",
+   "form_factor": "wide",
+   "label": "Kolaps SI na računalniku"
+  }
+ ]
+}
