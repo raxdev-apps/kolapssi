@@ -1,6 +1,6 @@
 /* Kolaps SI · service worker: igra deluje brez interneta in enkrat na dan opomni na dnevni izziv.
    Ob vsaki novi izdaji povečaj C, da igralci dobijo novo različico. */
-const C = 'kolaps-3.3.2', S = 'stanje-kolaps';
+const C = 'kolaps-3.4.0', S = 'stanje-kolaps';
 const F = ['./', 'manifest.webmanifest', 'favicon.ico', 'icons/favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/badge-96.png', 'karta.webp', 'zima.webp'];
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(F)).then(() => self.skipWaiting())));
 // brišemo samo svoje stare različice: predpomnilnik si delijo vse igre na raxdev-apps.github.io
