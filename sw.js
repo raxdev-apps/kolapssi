@@ -3,7 +3,7 @@
 const C = 'kolaps-3.5.1', S = 'stanje-kolaps';
 const F = ['./', 'manifest.webmanifest', 'favicon.ico', 'icons/favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/badge-96.png', 'karta.webp', 'zima.webp'];
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(F)).then(() => self.skipWaiting())));
-// brišemo samo svoje stare različice: predpomnilnik si delijo vse igre na raxdev-apps.github.io
+// brišemo samo svoje stare različice: predpomnilnik si delijo vse igre na raxdevlab.com
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('kolaps-') && x !== C).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 // skupni deli RAXDEV (prijava, denarnica, trgovina) gredo vedno iz omrežja; igra najprej s spleta, brez povezave iz shrambe
 self.addEventListener('fetch', e => { if (e.request.method !== 'GET' || !e.request.url.startsWith(self.registration.scope)) return;
