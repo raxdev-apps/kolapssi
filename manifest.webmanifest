@@ -8,8 +8,8 @@
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#0b2b22",
- "theme_color": "#0b2b22",
+ "background_color": "#040c08",
+ "theme_color": "#0a1310",
  "categories": [
   "games"
  ],
@@ -75,31 +75,31 @@
  "screenshots": [
   {
    "src": "icons/zaslon-1.webp",
-   "sizes": "540x1198",
+   "sizes": "540x1169",
    "type": "image/webp",
    "form_factor": "narrow",
    "label": "Začetni zaslon"
   },
   {
    "src": "icons/zaslon-2.webp",
-   "sizes": "540x1198",
+   "sizes": "540x1169",
    "type": "image/webp",
    "form_factor": "narrow",
-   "label": "Izmena na primorki"
+   "label": "Kamera v živo"
   },
   {
    "src": "icons/zaslon-3.webp",
-   "sizes": "540x1198",
+   "sizes": "540x1169",
    "type": "image/webp",
    "form_factor": "narrow",
-   "label": "Moj center"
+   "label": "AC Boss"
   },
   {
    "src": "icons/zaslon-siroko.webp",
    "sizes": "1280x720",
    "type": "image/webp",
    "form_factor": "wide",
-   "label": "Kolaps SI na računalniku"
+   "label": "Kamera v živo na računalniku"
   }
  ]
 }
